@@ -176,7 +176,7 @@
         <profile>
             <id>quarkus</id>
             <properties>
-                <quarkus.version>3.40.1.2</quarkus.version>
+                <quarkus.version>4.0.1</quarkus.version>
             </properties>
             <dependencyManagement>
                 <dependencies>
