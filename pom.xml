@@ -17,7 +17,7 @@
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jakarta.ee.version>11.0.0</jakarta.ee.version>
-        <microprofile.version>7.1</microprofile.version>
+        <microprofile.version>7.2</microprofile.version>
         <failOnMissingWebXml>false</failOnMissingWebXml>
     </properties>
 
