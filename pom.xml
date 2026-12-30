@@ -18,7 +18,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jakarta.ee.version>11.0.0</jakarta.ee.version>
         <microprofile.version>7.2</microprofile.version>
-        <rest-assured.version>7.0.0</rest-assured.version>
+        <rest-assured.version>7.0.1</rest-assured.version>
         <failOnMissingWebXml>false</failOnMissingWebXml>
     </properties>
 
