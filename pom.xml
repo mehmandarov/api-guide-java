@@ -274,7 +274,7 @@
         <profile>
             <id>helidon</id>
             <properties>
-                <helidon.version>27.0.2</helidon.version>
+                <helidon.version>27.0.3</helidon.version>
             </properties>
             <dependencyManagement>
                 <dependencies>
